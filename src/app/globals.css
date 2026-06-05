@@ -1,26 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f9fafb;
+  --foreground: #111827;
+  --uw-purple: #4b2e83;
+  --uw-purple-dark: #3d2569;
+  --uw-lavender: #b7a9d6;
+  --uw-lavender-light: #ede9f5;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-uw-purple: var(--uw-purple);
+  --color-uw-purple-dark: var(--uw-purple-dark);
+  --color-uw-lavender: var(--uw-lavender);
+  --color-uw-lavender-light: var(--uw-lavender-light);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+/* Recharts tooltip polish */
+.recharts-default-tooltip {
+  border-radius: 8px !important;
 }
